@@ -1,0 +1,40 @@
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Private configuration
+.env
+.env.*
+!.env.example
+
+# Internal workbench notes
+.workbuddy-ai/
+
+# Dependencies and generated packages
+node_modules/
+.10k/tools/node_modules/
+backend/vendor/
+backend/node_modules/
+
+# Laravel runtime artifacts
+backend/bootstrap/cache/*.php
+backend/storage/framework/cache/
+backend/storage/framework/sessions/
+backend/storage/framework/testing/
+backend/storage/framework/views/
+backend/storage/logs/
+backend/.php-test/
+backend/.phpunit.cache
+backend/.phpunit.result.cache
+backend/public/hot
+backend/public/storage
+
+# Editors
+.vscode/
+.idea/
+
+# Large review artifacts (scripts stay tracked)
+review/*.png
+review/*.mp4
+review/shots/

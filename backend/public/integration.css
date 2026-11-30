@@ -1,0 +1,43 @@
+/* Small additions for the Laravel-backed pages; shipped engines untouched. */
+
+.btn:disabled,
+button.btn[disabled],
+.qty button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.cart-item-warning {
+  margin: .4rem 0 0;
+  font-size: .82rem;
+  color: #e6a08a;
+}
+
+.checkout-steps span {
+  transition: color .3s ease, opacity .3s ease;
+}
+
+.checkout-confirmed {
+  grid-column: 1 / -1;
+  padding-block: 3rem;
+}
+
+.checkout-confirmed .cart-empty-title {
+  margin-block: .75rem 1rem;
+  letter-spacing: -.02em;
+}
+
+.checkout-confirmed strong {
+  color: #f3e6d8;
+  font-weight: 600;
+}
+
+.checkout-confirmed .btn {
+  margin-top: 1.75rem;
+}
+
+@media (max-width: 720px) {
+  .checkout-confirmed {
+    padding-block: 2rem;
+  }
+}
